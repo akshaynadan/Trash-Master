@@ -1,0 +1,6 @@
+{
+  "name": "Trash Master",
+  "description": "IoT-enabled smart dustbin system with real-time waste calculation, user rewards, and data analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

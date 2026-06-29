@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Smart Clean-Tech Energy Arc (Sky Blue) -->
+    <path
+        android:pathData="M31,48 C27,33 37,21 54,21 C66,21 75,28 77,36"
+        android:strokeWidth="2.5"
+        android:strokeColor="#0EA5E9"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+        
+    <!-- Floating Eco Leaves at the top (Sky Blue & Light Green) -->
+    <path
+        android:pathData="M54,32 c1,-4.5 4.5,-7.5 9,-7.5 c0,4.5 -4.5,7.5 -9,7.5 z"
+        android:fillColor="#4ADE80" />
+    <path
+        android:pathData="M54,32 c-1,-4.5 -4.5,-7.5 -9,-7.5 c0,4.5 4.5,7.5 9,7.5 z"
+        android:fillColor="#0EA5E9" />
+        
+    <!-- Physical Smart Waste Bin Body -->
+    <!-- Handle -->
+    <path
+        android:pathData="M49,39 h10 c1.1,0 2,0.9 2,2 v2 H47 v-2 c0,-1.1 0.9,-2 2,-2 z"
+        android:fillColor="#FFFFFF" />
+    <!-- Lid -->
+    <path
+        android:pathData="M37,43 h34 c1.6,0 3,1.4 3,3 v2 H34 v-2 c0,-1.6 1.4,-3 3,-3 z"
+        android:fillColor="#FFFFFF" />
+    <!-- Body -->
+    <path
+        android:pathData="M39,50 h30 c1.1,0 2,0.9 1.9,2.0 l-3,22 c-0.4,2.8 -2.8,5.0 -5.6,5.0 h-14.6 c-2.8,0 -5.2,-2.2 -5.6,-5.0 l-3,-22 c-0.1,-1.1 0.8,-2.0 1.9,-2.0 z"
+        android:fillColor="#FFFFFF" />
+        
+    <!-- Dual-Eco Logo Badge inside the Bin Body -->
+    <!-- Green Leaf Badge -->
+    <path
+        android:pathData="M54,64 c-1.5,-2.5 1,-5.5 3.5,-5.5 c2.5,0 2.5,3 2.5,5.5 c-2.5,0 -5,2.5 -6,0 z"
+        android:fillColor="#4ADE80" />
+    <!-- Blue Leaf Badge -->
+    <path
+        android:pathData="M51,62 c1,-2.2 -0.5,-4.5 -2.7,-4.5 c-2.2,0 -2.2,2.2 -2.2,4.5 c2.2,0 4.5,2.2 4.9,0 z"
+        android:fillColor="#0EA5E9" />
+</vector>
